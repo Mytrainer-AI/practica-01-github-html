@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos de HTML - Práctica 2 de HTML</title>
+    <link rel="icon" href="img_optimizadas/favicon.svg" type="image/svg+xml">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 20px;
+        }
+        header, main, section, footer, pre, th, td, input, select, button, textarea {
+            background-color: white;
+            color: black;
+        }
+        h1, h2 {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        input, select, button, pre, code, textarea {
+            font-family: Arial, sans-serif;
+        }
+        a { color: black; }
+        section { margin-bottom: 30px; }
+        img { max-width: 100%; height: auto; }
+        pre { padding: 10px; overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid black; padding: 8px; text-align: left; }
+        .tabla { overflow-x: auto; }
+        textarea { width: 100%; box-sizing: border-box; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Conceptos de HTML</h1>
+        <nav>
+            <ul>
+            <li><a href="index.html"><img src="img_optimizadas/inicio.svg" alt="Volver al inicio" title="Volver al inicio" width="24" height="24"></a></li>
+            <li><a href="conceptos.html">Conceptos</a></li>
+            <li><a href="optimizacion.html">Optimización de imágenes</a></li>
+            <li><a href="formulario.html">Formulario</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Texto y títulos</h2>
+            <p>Los títulos organizan los apartados de una página. Se utilizan las etiquetas h1 hasta h6. Los párrafos se escriben con p. También podemos destacar palabras con strong y em.</p>
+            <p><label for="ejemplo-1"><strong>Ejemplo:</strong></label></p>
+            <textarea id="ejemplo-1" readonly rows="5" cols="90"><h1>Mi página web</h1>
+<h2>Presentación</h2>
+<p>Estoy aprendiendo <strong>HTML</strong>.</p>
+<p>Hay que practicar <em>poco a poco</em>.</p></textarea>
+        </section>
+
+        <section>
+            <h2>Listas</h2>
+            <p>Las listas agrupan varios elementos. La etiqueta ul crea una lista con viñetas y ol crea una lista numerada. Cada elemento de la lista se escribe con li.</p>
+            <p><label for="ejemplo-2"><strong>Ejemplo:</strong></label></p>
+            <textarea id="ejemplo-2" readonly rows="10" cols="90"><ul>
+    <li>Texto</li>
+    <li>Imágenes</li>
+</ul>
+
+<ol>
+    <li>Crear el archivo.</li>
+    <li>Abrirlo en el navegador.</li>
+</ol></textarea>
+        </section>
+
+        <section>
+            <h2>Imágenes</h2>
+            <img src="img_optimizadas/codigo-html.webp" alt="Código HTML y CSS de colores en la pantalla de un ordenador" title="Ejemplo de código" width="320">
+            <p>La etiqueta img permite añadir una imagen. src indica dónde está el archivo, alt describe su contenido y title muestra un texto al dejar el ratón encima.</p>
+            <p><label for="ejemplo-3"><strong>Ejemplo:</strong></label></p>
+            <textarea id="ejemplo-3" readonly rows="4" cols="90"><img src="img_optimizadas/codigo-html.webp"
+     alt="Código HTML y CSS de colores en la pantalla de un ordenador"
+     title="Código de una página web" width="320"></textarea>
+        </section>
+
+        <section>
+            <h2>Tablas</h2>
+            <p>Las tablas organizan datos en filas y columnas. tr crea una fila, th una celda de encabezado y td una celda de datos. thead, tbody y tfoot separan la cabecera, el cuerpo y el pie de la tabla.</p>
+            <p><label for="ejemplo-4"><strong>Ejemplo:</strong></label></p>
+            <textarea id="ejemplo-4" readonly rows="13" cols="90"><table>
+    <thead>
+        <tr><th>Formato</th><th>Cantidad</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>JPG</td><td>3</td></tr>
+        <tr><td>WebP</td><td>3</td></tr>
+    </tbody>
+    <tfoot>
+        <tr><td>Total</td><td>6</td></tr>
+    </tfoot>
+</table></textarea>
+        </section>
+
+        <section>
+            <h2>Formularios</h2>
+            <p>Los formularios permiten recoger información. form contiene los campos, label indica qué hay que escribir e input permite introducir los datos. required hace que un campo sea obligatorio.</p>
+            <p><label for="ejemplo-5"><strong>Ejemplo:</strong></label></p>
+            <textarea id="ejemplo-5" readonly rows="7" cols="90"><form action="https://formspree.io/f/TU_ID" method="post">
+    <label for="correo">Email:</label>
+    <input type="email" id="correo" name="email" required>
+    <button type="submit">Enviar</button>
+    <button type="reset">Reset</button>
+</form></textarea>
+        </section>
+    </main>
+
+    <footer>
+        <p>Julián Mora - Práctica 2 de HTML - Curso 2026-2027</p>
+    </footer>
+</body>
+</html>

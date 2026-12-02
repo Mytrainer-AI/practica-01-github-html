@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos aprendidos en HTML - Práctica 2 de HTML</title>
+    <link rel="icon" href="img_optimizadas/favicon.svg" type="image/svg+xml">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 20px;
+        }
+        header, main, section, footer, pre, th, td, input, select, button {
+            background-color: white;
+            color: black;
+        }
+        h1, h2 {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        input, select, button, pre, code {
+            font-family: Arial, sans-serif;
+        }
+        a { color: black; }
+        section { margin-bottom: 30px; }
+        img { max-width: 100%; height: auto; }
+        pre { padding: 10px; overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid black; padding: 8px; text-align: left; }
+        .tabla { overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Conceptos aprendidos en HTML</h1>
+        <nav>
+            <ul>
+            <li><a href="index.html"><img src="img_optimizadas/inicio.svg" alt="Volver al inicio" title="Volver al inicio" width="24" height="24"></a></li>
+            <li><a href="conceptos.html">Conceptos</a></li>
+            <li><a href="optimizacion.html">Optimización de imágenes</a></li>
+            <li><a href="formulario.html">Formulario</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Bienvenidos a mi página</h2>
+            <p>He preparado esta página para explicar algunas cosas básicas de <strong>HTML</strong>. En cada apartado hay una explicación y un ejemplo.</p>
+
+            <!-- Esta base debe animarse en Canva y exportarse como GIF.
+                 Después, cambiar cabecera-html.svg por cabecera-html.gif. -->
+            <img src="img_optimizadas/cabecera-html.gif"
+                 alt="Cabecera sobre los conceptos aprendidos en HTML"
+                 title="Aprendiendo HTML" width="700">
+        </section>
+
+        <section>
+            <h2>¿Qué es HTML?</h2>
+            <p><strong>HTML</strong> significa <em>HyperText Markup Language</em>. Es un lenguaje de marcas que sirve para organizar el contenido de una página web.</p>
+            <p>Utiliza <strong>etiquetas</strong> para crear títulos, párrafos, listas, imágenes, tablas y formularios. Muchas etiquetas tienen una apertura y un cierre.</p>
+            <p>Por ejemplo, la etiqueta <em>p</em> se utiliza para escribir un párrafo y la etiqueta <em>h1</em> para el título principal.</p>
+        </section>
+
+        <section>
+            <h2>Imágenes relacionadas con el diseño web</h2>
+            <p>He elegido estas tres imágenes de Pixabay porque están relacionadas con el diseño web. Las versiones que se muestran ocupan menos que los archivos originales.</p>
+            <figure>
+                <img src="img_optimizadas/codigo-html.webp"
+                     alt="Código HTML y CSS de colores en la pantalla de un ordenador"
+                     title="Código de una página web" width="320">
+                <figcaption>Foto de jamesmarkosborne en <a href="https://pixabay.com/photos/code-html-digital-coding-web-1076536/">Pixabay</a>.</figcaption>
+            </figure>
+            <figure>
+                <img src="img_optimizadas/diseno-web.webp"
+                     alt="Escritorio con un portátil, un cuaderno y un libro de HTML y CSS"
+                     title="Material para aprender diseño web" width="320">
+                <figcaption>Foto de vanmarciano en <a href="https://pixabay.com/photos/web-design-laptop-html-design-2038872/">Pixabay</a>.</figcaption>
+            </figure>
+            <figure>
+                <img src="img_optimizadas/espacio-trabajo.webp"
+                     alt="Portátil con código abierto junto a un cuaderno y un bolígrafo"
+                     title="Un espacio para practicar HTML" width="320">
+                <figcaption>Foto de Goumbik en <a href="https://pixabay.com/photos/business-technology-notebook-laptop-2717066/">Pixabay</a>.</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>Julián Mora - Práctica 2 de HTML - Curso 2026-2027</p>
+    </footer>
+</body>
+</html>

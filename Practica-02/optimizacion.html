@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimización de imágenes - Práctica 2 de HTML</title>
+    <link rel="icon" href="img_optimizadas/favicon.svg" type="image/svg+xml">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 20px;
+        }
+        header, main, section, footer, pre, th, td, input, select, button {
+            background-color: white;
+            color: black;
+        }
+        h1, h2 {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        input, select, button, pre, code {
+            font-family: Arial, sans-serif;
+        }
+        a { color: black; }
+        section { margin-bottom: 30px; }
+        img { max-width: 100%; height: auto; }
+        pre { padding: 10px; overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid black; padding: 8px; text-align: left; }
+        .tabla { overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Optimización de imágenes</h1>
+        <nav>
+            <ul>
+            <li><a href="index.html"><img src="img_optimizadas/inicio.svg" alt="Volver al inicio" title="Volver al inicio" width="24" height="24"></a></li>
+            <li><a href="conceptos.html">Conceptos</a></li>
+            <li><a href="optimizacion.html">Optimización de imágenes</a></li>
+            <li><a href="formulario.html">Formulario</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Comparación del tamaño de las imágenes</h2>
+            <img src="img_optimizadas/diseno-web.webp" alt="Escritorio con un portátil, un cuaderno y un libro de HTML y CSS" title="Imagen utilizada en la práctica" width="320">
+            <p>Una imagen puede ocupar bastante espacio. Al optimizarla intentamos que pese menos y que la página tarde menos en cargar.</p>
+            <p>Se han guardado los JPG descargados de Pixabay en la carpeta img_original. Con Squoosh se han creado versiones WebP de 960 píxeles de ancho y calidad 75, guardadas en img_optimizadas.</p>
+            <p>Los tamaños de la tabla son los de los archivos incluidos en este trabajo. Un KiB equivale a 1024 bytes.</p>
+
+            <div class="tabla">
+                <table>
+                    <caption>Tamaño antes y después de optimizar</caption>
+                    <thead>
+                        <tr>
+                            <th>Nombre de imagen</th>
+                            <th>Descripción alt</th>
+                            <th>Tamaño sin optimizar</th>
+                            <th>Tamaño optimizado</th>
+                            <th>Plataforma utilizada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>codigo-html.jpg</td>
+                            <td>Código HTML y CSS de colores en la pantalla de un ordenador</td>
+                            <td>253,19 KiB</td>
+                            <td>60,15 KiB</td>
+                            <td>Squoosh</td>
+                        </tr>
+                        <tr>
+                            <td>diseno-web.jpg</td>
+                            <td>Escritorio con un portátil, un cuaderno y un libro de HTML y CSS</td>
+                            <td>259,09 KiB</td>
+                            <td>48,70 KiB</td>
+                            <td>Squoosh</td>
+                        </tr>
+                        <tr>
+                            <td>espacio-trabajo.jpg</td>
+                            <td>Portátil con código abierto junto a un cuaderno y un bolígrafo</td>
+                            <td>140,02 KiB</td>
+                            <td>22,15 KiB</td>
+                            <td>Squoosh</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Total</td>
+                            <td>652,30 KiB</td>
+                            <td>130,99 KiB</td>
+                            <td>Squoosh</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <p>En total, las tres imágenes ocupan un <strong>79,92 % menos</strong> después de optimizarlas.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Julián Mora - Práctica 2 de HTML - Curso 2026-2027</p>
+    </footer>
+</body>
+</html>

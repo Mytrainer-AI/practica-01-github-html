@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario - Práctica 2 de HTML</title>
+    <link rel="icon" href="img_optimizadas/favicon.svg" type="image/svg+xml">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 20px;
+        }
+        header, main, section, footer, pre, th, td, input, select, button {
+            background-color: white;
+            color: black;
+        }
+        h1, h2 {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        input, select, button, pre, code {
+            font-family: Arial, sans-serif;
+        }
+        a { color: black; }
+        section { margin-bottom: 30px; }
+        img { max-width: 100%; height: auto; }
+        pre { padding: 10px; overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid black; padding: 8px; text-align: left; }
+        .tabla { overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Formulario</h1>
+        <nav>
+            <ul>
+            <li><a href="index.html"><img src="img_optimizadas/inicio.svg" alt="Volver al inicio" title="Volver al inicio" width="24" height="24"></a></li>
+            <li><a href="conceptos.html">Conceptos</a></li>
+            <li><a href="optimizacion.html">Optimización de imágenes</a></li>
+            <li><a href="formulario.html">Formulario</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Valoración de la práctica</h2>
+            <p>Aquí puedes elegir uno de los conceptos y decir qué te ha parecido la práctica. También tienes que escribir tu correo.</p>
+
+            <form action="https://formspree.io/f/xwlogrbn" method="post">
+                <p>
+                    <label for="email">Email de contacto:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="concepto">Concepto de HTML:</label><br>
+                    <select id="concepto" name="concepto" required>
+                        <option value="">Selecciona un concepto</option>
+                        <option value="Texto y títulos">Texto y títulos</option>
+                        <option value="Listas">Listas</option>
+                        <option value="Imágenes">Imágenes</option>
+                        <option value="Tablas">Tablas</option>
+                        <option value="Formularios">Formularios</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>¿Cómo valorarías la práctica?</legend>
+                    <label><input type="radio" name="valoracion" value="Difícil" required> Difícil</label><br>
+                    <label><input type="radio" name="valoracion" value="Difícil no, pero un poco larga sí" required> Difícil no, pero un poco larga sí</label><br>
+                    <label><input type="radio" name="valoracion" value="Normal" required> Normal</label><br>
+                    <label><input type="radio" name="valoracion" value="Fácil" required> Fácil</label><br>
+                    <label><input type="radio" name="valoracion" value="Pan comido" required> Pan comido</label><br>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Reset</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Julián Mora - Práctica 2 de HTML - Curso 2026-2027</p>
+    </footer>
+</body>
+</html>
